@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>霧階茶室 Wujie Tea House｜台灣中部高山烏龍、焙火烏龍與冬片</title>
+  <meta name="description" content="霧階茶室是位於台灣中部山區的小型預約制茶室，精選海拔一千公尺以上高山烏龍、中焙火烏龍與季節冬片，提供山中品茶預約與小批茶禮盒網購。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="top" aria-hidden="true"></div>
+
+  <!-- Boot loader (hidden immediately in ?screenshot=1 once visible images + fonts load) -->
+  <div id="stage-loader" class="stage-loader" role="status" aria-live="polite">
+    <div class="loader-inner">
+      <span class="loader-mark">霧階茶室</span>
+      <span class="loader-bar"><span class="loader-fill"></span></span>
+    </div>
+  </div>
+
+  <!-- Minimal bar-free corner header (strictly hidden & inert at p = 0) -->
+  <header id="corner-chrome" class="corner-chrome" data-theme="dark-ink" aria-hidden="true" inert>
+    <a href="#top" id="brand-home" class="brand-wordmark" data-qa-label="nav-brand: 霧階茶室">霧階茶室</a>
+    <div class="corner-actions">
+      <button type="button" class="chrome-btn chrome-btn-secondary" data-open-dialog="shop-dialog" data-qa-label="nav-btn: 選購禮盒">選購禮盒</button>
+      <button type="button" class="chrome-btn chrome-btn-primary" data-open-dialog="booking-dialog" data-qa-label="nav-btn: 預約品茶">預約品茶</button>
+    </div>
+  </header>
+
+  <!-- Fixed Full-Viewport 2.5D Multi-Plane Stage -->
+  <main id="stage" class="stage" aria-label="霧階茶室捲動敘事舞台">
+    <div id="stage-frame" class="stage-frame">
+
+      <!-- SCENE 1: Opening Cover (Z-sandwiched monumental title) -->
+      <section id="scene-1" class="scene scene-1" aria-label="霧階茶室開場封面">
+        <img id="s1-scene" class="layer layer-scene" src="assets/layers/s1-scene-3840.webp" alt="台灣中部高海拔層疊茶園與晨霧山谷" width="3840" height="2160">
+        <div id="cover-title-layer" class="cover-title-layer">
+          <h1 class="cover-title" data-qa-label="cover-title: 霧階茶室">霧階茶室</h1>
+        </div>
+        <img id="s1-mid" class="layer layer-mid" src="assets/layers/s1-mid-3840.webp" alt="" aria-hidden="true" width="3840" height="2160">
+        <img id="s1-near" class="layer layer-near" src="assets/layers/s1-near-3840.webp" alt="" aria-hidden="true" width="3840" height="2160">
+      </section>
+
+      <!-- SCENE 2: Terroir & Altitude -->
+      <section id="scene-2" class="scene scene-2" aria-label="高海拔風土與礫岩地質">
+        <img id="s2-scene" class="layer layer-scene" src="assets/layers/s2-scene-3840.webp" alt="陡峭高海拔砂質片狀礫岩茶園與雲霧山谷" width="3840" height="2160">
+        <img id="s2-mid" class="layer layer-mid" src="assets/layers/s2-mid-3840.webp" alt="" aria-hidden="true" width="3840" height="2160">
+        <img id="s2-near" class="layer layer-near" src="assets/layers/s2-near-3840.webp" alt="" aria-hidden="true" width="3840" height="2160">
+      </section>
+
+      <!-- SCENE 3: Craftsmanship -->
+      <section id="scene-3" class="scene scene-3" aria-label="午時採摘與浪菁焙火工藝">
+        <img id="s3-scene" class="layer layer-scene" src="assets/layers/s3-scene-3840.webp" alt="台灣山區製茶室內的竹篩室內萎凋與木牆光影" width="3840" height="2160">
+        <img id="s3-mid" class="layer layer-mid" src="assets/layers/s3-mid-3840.webp" alt="" aria-hidden="true" width="3840" height="2160">
+        <img id="s3-near" class="layer layer-near" src="assets/layers/s3-near-3840.webp" alt="" aria-hidden="true" width="3840" height="2160">
+      </section>
+
+      <!-- SCENE 4: Seasons, Winter Sprout & Climate Resilience -->
+      <section id="scene-4" class="scene scene-4" aria-label="霜降冬茶與暖冬冬片">
+        <img id="s4-scene" class="layer layer-scene" src="assets/layers/s4-scene-3840.webp" alt="初冬清晨高海拔山嵐與茶園地平線" width="3840" height="2160">
+        <img id="s4-mid" class="layer layer-mid" src="assets/layers/s4-mid-3840.webp" alt="" aria-hidden="true" width="3840" height="2160">
+        <img id="s4-near" class="layer layer-near" src="assets/layers/s4-near-3840.webp" alt="" aria-hidden="true" width="3840" height="2160">
+      </section>
+
+      <!-- SCENE 5: Closing Finale — Visit & Gift Boxes -->
+      <section id="scene-5" class="scene scene-5" aria-label="霧階茶室品茶預約與禮盒選購">
+        <img id="s5-scene" class="layer layer-scene" src="assets/layers/s5-scene-3840.webp" alt="霧階茶室深色檜木室內空間與窗外雲霧山景" width="3840" height="2160">
+        <img id="s5-mid" class="layer layer-mid" src="assets/layers/s5-mid-3840.webp" alt="" aria-hidden="true" width="3840" height="2160">
+        <img id="s5-near" class="layer layer-near" src="assets/layers/s5-near-3840.webp" alt="" aria-hidden="true" width="3840" height="2160">
+      </section>
+
+      <!-- ONE-WAY PHYSICAL TRANSITION WIPES -->
+      <img id="wipe-1" class="wipe-layer" src="assets/layers/w1-column-3840.webp" alt="" aria-hidden="true" width="3840" height="2160">
+      <img id="wipe-2" class="wipe-layer" src="assets/layers/w2-ledge-3840.webp" alt="" aria-hidden="true" width="3840" height="2160">
+      <img id="wipe-3-left" class="wipe-layer" src="assets/layers/w3-door-left-3840.webp" alt="" aria-hidden="true" width="3840" height="2160">
+      <img id="wipe-3-right" class="wipe-layer" src="assets/layers/w3-door-right-3840.webp" alt="" aria-hidden="true" width="3840" height="2160">
+      <img id="wipe-4" class="wipe-layer" src="assets/layers/w4-pier-3840.webp" alt="" aria-hidden="true" width="3840" height="2160">
+
+    </div>
+
+    <!-- Viewport-Anchored Editorial Copy Layer (clean margins across 16:10, 16:9 & mobile) -->
+    <div class="copy-layer">
+      <div id="s1-caption" class="cover-caption-layer">
+        <p class="cover-subtitle" data-qa-label="cover-subtitle">台灣中部高山烏龍、焙火烏龍與冬片</p>
+      </div>
+
+      <div id="copy-2" class="copy-block copy-left copy-dark">
+        <h2>海拔過千米，茶湯才夠甜潤</h2>
+        <p>台灣高山茶以海拔 1,000 公尺為界，從大阿里山四鄉、杉林溪核心茶帶，一路上行至 1,450 至 2,500 公尺的臺中和平梨山砂質片狀礫岩坡地。冷涼雲霧縮短日照，壓低苦澀兒茶素，同時累積更多茶胺酸與果膠質，茶湯自然清甜稠滑。</p>
+        <p class="copy-detail">高冷區段一年僅採 2 至 3 次；2024 年臺中每公頃年收量 607 公斤，約為全國平均 1,150 公斤的一半。</p>
+      </div>
+
+      <div id="copy-3" class="copy-block copy-right copy-light">
+        <h2>趁午時走水，以溫濕與火候定香</h2>
+        <p>依循高山茶手採標準採摘 1 心 2 至 3 葉至對口芽，避開晨露摘下含水量較低的午時菜。在室溫 22 至 25°C、相對濕度 70 至 75% 的室內歷經 4 至 5 次靜置浪菁，讓葉緣 8 至 25% 輕發酵轉出蘭花與玉蘭花香，再以 60 至 65°C 熱團揉成球，將含水率嚴控於 5% 以下。</p>
+        <p class="copy-detail">若偏好溫潤醇厚，則選取 25 至 30% 中發酵茶菁施以中焙火，收斂出金黃湯色與熟果焙香。</p>
+      </div>
+
+      <div id="copy-4" class="copy-block copy-center-top copy-dark">
+        <h2>霜降收冬茶，暖冬才等得到冬片</h2>
+        <p>海拔越高，春茶越晚採、冬茶越早收。大阿里山冬茶多落於霜降至小雪間採收；待冬茶採畢，茶樹原該低溫休眠，唯有遇上 12 月底至隔年 1 月的暖冬回溫，才會吐出極少數新芽，製成苦澀極低、清甜耐泡的冬片。</p>
+        <p class="copy-detail">走過 2021 與 2023 年春旱考驗，合作茶園導入精準滴灌與防霜風扇，以小批收成留住每一季山頭氣。</p>
+      </div>
+
+      <div id="copy-5" class="copy-block copy-left copy-light copy-finale">
+        <h2>上山喝一杯茶，或把一季霧氣帶回家</h2>
+        <p>霧階茶室採全預約制品茶，每場席次為您手沖高山清香烏龍、中焙火烏龍與季節冬片；不克上山的朋友，也能直接線上預訂當季小批茶禮盒，由山區茶室新鮮封罐寄出。</p>
+        <div class="finale-actions">
+          <button type="button" class="cta-btn cta-btn-solid" data-open-dialog="booking-dialog">預約品茶席次</button>
+          <button type="button" class="cta-btn cta-btn-outline" data-open-dialog="shop-dialog">選購茶葉禮盒</button>
+        </div>
+        <address class="finale-meta">週三至週日 10:00 - 17:30 預約制 · 霧階茶室（中部山區虛構品牌示範）</address>
+      </div>
+    </div>
+  </main>
+
+  <!-- Scroll-height spacer driving reversible progress p in [0, 1] -->
+  <div id="scroll-track" class="scroll-track" aria-hidden="true"></div>
+
+  <!-- DIALOG 1: Tasting Reservation -->
+  <dialog id="booking-dialog" class="tea-dialog" aria-labelledby="booking-title">
+    <div class="dialog-shell">
+      <div class="dialog-header">
+        <div>
+          <h2 id="booking-title">預約山中品茶席次</h2>
+          <p class="dialog-lead">每場 90 分鐘全預約制，每人 NT$ 650（可折抵現場購茶 NT$ 200），一次品飲高山清香烏龍、中焙火烏龍與當季冬片。</p>
+        </div>
+        <button type="button" class="dialog-close" data-close-dialog aria-label="關閉預約視窗">關閉</button>
+      </div>
+
+      <form id="booking-form" class="dialog-form">
+        <div class="form-grid">
+          <label class="field">
+            <span>預約人姓名</span>
+            <input type="text" name="guestName" required placeholder="例如：陳怡君">
+          </label>
+          <label class="field">
+            <span>聯絡電話</span>
+            <input type="tel" name="phone" required placeholder="例如：0912-345-678">
+          </label>
+          <label class="field">
+            <span>希望日期（週三至週日）</span>
+            <input type="date" name="visitDate" required>
+          </label>
+          <label class="field">
+            <span>品茶場次</span>
+            <select name="timeSlot" required>
+              <option value="10:30 晨霧場">10:30 晨霧場</option>
+              <option value="13:30 午後場">13:30 午後場</option>
+              <option value="15:30 山嵐場">15:30 山嵐場</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>同行人數</span>
+            <select name="partySize" required>
+              <option value="1 位">1 位</option>
+              <option value="2 位" selected>2 位</option>
+              <option value="3 位">3 位</option>
+              <option value="4 位">4 位</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>偏好品飲重點</span>
+            <select name="focus">
+              <option value="三款經典全品飲">三款經典全品飲（清香、焙火、冬片）</option>
+              <option value="高海拔清香烏龍比較">高海拔清香烏龍對照</option>
+              <option value="中焙火烏龍火候探討">中焙火烏龍與茶湯喉韻</option>
+            </select>
+          </label>
+        </div>
+        <label class="field">
+          <span>備註（過敏原或交通提醒）</span>
+          <textarea name="notes" rows="2" placeholder="山區午後易起霧，歡迎留下預計抵達方式或飲食忌口"></textarea>
+        </label>
+        <div class="dialog-footer">
+          <p class="dialog-note">霧階茶室為虛構品牌展示，本表單僅於本機產生模擬預約編號。</p>
+          <button type="submit" class="submit-btn">確認預約席次</button>
+        </div>
+      </form>
+
+      <div id="booking-confirm" class="dialog-confirm" hidden>
+        <h3>已為您保留模擬品茶席次</h3>
+        <p id="booking-confirm-text"></p>
+        <button type="button" class="submit-btn" id="booking-reset">重新預約或修改</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- DIALOG 2: Online Tea Gift Box Shop -->
+  <dialog id="shop-dialog" class="tea-dialog" aria-labelledby="shop-title">
+    <div class="dialog-shell">
+      <div class="dialog-header">
+        <div>
+          <h2 id="shop-title">線上選購季節茶與禮盒</h2>
+          <p class="dialog-lead">當季小批新鮮封罐，含水率嚴控 5% 以下；單筆滿 NT$ 2,000 免運費，常溫宅配寄出。</p>
+        </div>
+        <button type="button" class="dialog-close" data-close-dialog aria-label="關閉選購視窗">關閉</button>
+      </div>
+
+      <form id="shop-form" class="dialog-form">
+        <div class="product-list" role="group" aria-label="茶品與禮盒清單">
+          <article class="product-row" data-sku="highland" data-name="清香高山烏龍（75g）" data-price="980">
+            <div class="product-info">
+              <h3>清香高山烏龍（75g 密封罐）</h3>
+              <p>海拔 1,000 公尺以上青心烏龍手採午時菜，8–25% 輕發酵，蘭花與玉蘭花清香、茶湯稠滑甘甜。</p>
+            </div>
+            <div class="product-ctrl">
+              <span class="product-price">NT$ 980</span>
+              <div class="stepper">
+                <button type="button" class="step-btn" data-step="-1" aria-label="減少清香高山烏龍數量">-</button>
+                <span class="step-qty" data-qty>1</span>
+                <button type="button" class="step-btn" data-step="1" aria-label="增加清香高山烏龍數量">+</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-row" data-sku="roasted" data-name="中焙火烏龍（75g）" data-price="920">
+            <div class="product-info">
+              <h3>中焙火烏龍（75g 密封罐）</h3>
+              <p>25–30% 中發酵搭配中焙火工序，水色金黃明亮，具溫潤焙火甜香與紮實喉韻。</p>
+            </div>
+            <div class="product-ctrl">
+              <span class="product-price">NT$ 920</span>
+              <div class="stepper">
+                <button type="button" class="step-btn" data-step="-1" aria-label="減少中焙火烏龍數量">-</button>
+                <span class="step-qty" data-qty>0</span>
+                <button type="button" class="step-btn" data-step="1" aria-label="增加中焙火烏龍數量">+</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-row" data-sku="winter" data-name="暖冬限定冬片（75g）" data-price="1180">
+            <div class="product-info">
+              <h3>暖冬限定冬片（75g 密封罐）</h3>
+              <p>冬茶採收後 12 月底至隔年 1 月暖冬萌發之稀少新芽，日夜溫差大、苦澀極低且清甜耐泡。</p>
+            </div>
+            <div class="product-ctrl">
+              <span class="product-price">NT$ 1,180</span>
+              <div class="stepper">
+                <button type="button" class="step-btn" data-step="-1" aria-label="減少暖冬限定冬片數量">-</button>
+                <span class="step-qty" data-qty>0</span>
+                <button type="button" class="step-btn" data-step="1" aria-label="增加暖冬限定冬片數量">+</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-row" data-sku="giftbox" data-name="霧階三季品飲禮盒（50g x 3）" data-price="2280">
+            <div class="product-info">
+              <h3>霧階三季品飲禮盒（50g x 3 罐）</h3>
+              <p>一次收藏高山清香烏龍、中焙火烏龍與季節冬片，附棉麻禮盒與手繪沖泡建議卡。</p>
+            </div>
+            <div class="product-ctrl">
+              <span class="product-price">NT$ 2,280</span>
+              <div class="stepper">
+                <button type="button" class="step-btn" data-step="-1" aria-label="減少霧階三季品飲禮盒數量">-</button>
+                <span class="step-qty" data-qty>0</span>
+                <button type="button" class="step-btn" data-step="1" aria-label="增加霧階三季品飲禮盒數量">+</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="order-summary">
+          <div class="summary-line">
+            <span>商品小計</span>
+            <strong id="shop-subtotal">NT$ 980</strong>
+          </div>
+          <div class="summary-line">
+            <span>宅配運費（滿 NT$ 2,000 免運）</span>
+            <span id="shop-shipping">NT$ 120</span>
+          </div>
+          <div class="summary-line summary-total">
+            <span>應付總計</span>
+            <strong id="shop-total">NT$ 1,100</strong>
+          </div>
+        </div>
+
+        <div class="form-grid">
+          <label class="field">
+            <span>收件人姓名</span>
+            <input type="text" name="recipient" required placeholder="例如：林明哲">
+          </label>
+          <label class="field">
+            <span>電子信箱</span>
+            <input type="email" name="email" required placeholder="example@mail.tw">
+          </label>
+        </div>
+        <label class="field">
+          <span>收件地址</span>
+          <input type="text" name="address" required placeholder="縣市、鄉鎮市區與完整門牌地址">
+        </label>
+
+        <div class="dialog-footer">
+          <p class="dialog-note">虛構品牌示範網站，不會進行實際扣款或寄送。</p>
+          <button type="submit" class="submit-btn" id="shop-submit">送出訂購單</button>
+        </div>
+      </form>
+
+      <div id="shop-confirm" class="dialog-confirm" hidden>
+        <h3>已收到您的模擬茶禮盒訂單</h3>
+        <p id="shop-confirm-text"></p>
+        <button type="button" class="submit-btn" id="shop-reset">繼續選購其他茶品</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+# Wujie Tea House (霧階茶室) - layer_pipeline.mjs generate 呼叫紀錄
+# 格式: [ISO時間] [BEFORE|AFTER] [#序號/45] [輸出檔名] | 用途: <描述> | 狀態: <STARTING|SUCCESS|FAIL: 原因>
+[2026-12-09T22:31:50+0800] [BEFORE] [#1/45] work/s1_scene_raw.png | 用途: Scene 1 開場封面 z-scene 基底 | 狀態: STARTING
+[2026-12-09T22:37:27+0800] [AFTER]  [#1/45] work/s1_scene_raw.png | 用途: Scene 1 開場封面 z-scene 基底 | 狀態: SUCCESS (Saved generated image -> work/s1_scene_raw.png (15721.6 KB, 3840x2160, channels=3, hasAlpha=false) )
+[2026-12-09T22:37:28+0800] [BEFORE] [#2/45] work/s2_scene_raw.png | 用途: Scene 2 風土海拔 z-scene 基底 | 狀態: STARTING
+[2026-12-09T22:42:17+0800] [AFTER]  [#2/45] work/s2_scene_raw.png | 用途: Scene 2 風土海拔 z-scene 基底 | 狀態: SUCCESS (Saved generated image -> work/s2_scene_raw.png (15545.4 KB, 3840x2160, channels=3, hasAlpha=false) )
+[2026-12-09T22:43:10+0800] [BEFORE] [#3/45] work/s3_scene_raw.png | 用途: Scene 3 製茶工藝 z-scene 基底 | 狀態: STARTING
+[2026-12-09T22:43:16+0800] [BEFORE] [#4/45] work/s1_mid_raw.png | 用途: Scene 1 開場封面 z-mid 階梯茶叢前景 | 狀態: STARTING
+[2026-12-09T22:44:07+0800] [AFTER]  [#3/45] work/s3_scene_raw.png | 用途: Scene 3 製茶工藝 z-scene 基底 | 狀態: SUCCESS (Saved generated image -> work/s3_scene_raw.png (16275.5 KB, 3840x2160, channels=3, hasAlpha=false))
+[2026-12-09T22:44:29+0800] [AFTER]  [#4/45] work/s1_mid_raw.png | 用途: Scene 1 開場封面 z-mid 階梯茶叢前景 | 狀態: SUCCESS (Saved generated image -> work/s1_mid_raw.png (9720.9 KB, 3840x2160, channels=4, hasAlpha=true))
+[2026-12-09T22:47:38+0800] [BEFORE] [#5/45] work/s4_scene_raw.png | 用途: Scene 4 冬茶與冬片 z-scene 基底 | 狀態: STARTING
+[2026-12-09T22:47:44+0800] [BEFORE] [#6/45] work/s1_near_raw.png | 用途: Scene 1 開場封面 z-near 檜木簷與山竹框景 | 狀態: STARTING
+[2026-12-09T22:48:21+0800] [AFTER]  [#5/45] work/s4_scene_raw.png | 用途: Scene 4 冬茶與冬片 z-scene 基底 | 狀態: SUCCESS (Saved generated image -> work/s4_scene_raw.png (15910.2 KB, 3840x2160, channels=3, hasAlpha=false) )
+[2026-12-09T22:48:22+0800] [BEFORE] [#7/45] work/s5_scene_raw.png | 用途: Scene 5 茶室結尾 z-scene 基底 | 狀態: STARTING
+[2026-12-09T22:48:35+0800] [AFTER]  [#6/45] work/s1_near_raw.png | 用途: Scene 1 開場封面 z-near 檜木簷與山竹框景 | 狀態: SUCCESS (Saved generated image -> work/s1_near_raw.png (3907.4 KB, 3840x2160, channels=4, hasAlpha=true) )
+[2026-12-09T22:48:36+0800] [BEFORE] [#8/45] work/s2_mid_raw.png | 用途: Scene 2 風土海拔 z-mid 採茶竹簍 | 狀態: STARTING
+[2026-12-09T22:49:01+0800] [AFTER]  [#7/45] work/s5_scene_raw.png | 用途: Scene 5 茶室結尾 z-scene 基底 | 狀態: SUCCESS (Saved generated image -> work/s5_scene_raw.png (14821.3 KB, 3840x2160, channels=3, hasAlpha=false) )
+[2026-12-09T22:49:02+0800] [BEFORE] [#9/45] work/s3_mid_raw.png | 用途: Scene 3 製茶工藝 z-mid 右下焙籠與球形茶葉 | 狀態: STARTING
+[2026-12-09T22:49:25+0800] [AFTER]  [#8/45] work/s2_mid_raw.png | 用途: Scene 2 風土海拔 z-mid 採茶竹簍 | 狀態: SUCCESS (Saved generated image -> work/s2_mid_raw.png (4950.5 KB, 3840x2160, channels=4, hasAlpha=true) )
+[2026-12-09T22:49:26+0800] [BEFORE] [#10/45] work/s2_near_raw.png | 用途: Scene 2 風土海拔 z-near 青心烏龍嫩芽近景 | 狀態: STARTING
+[2026-12-09T22:49:58+0800] [AFTER]  [#9/45] work/s3_mid_raw.png | 用途: Scene 3 製茶工藝 z-mid 右下焙籠與球形茶葉 | 狀態: SUCCESS (Saved generated image -> work/s3_mid_raw.png (1483.9 KB, 3840x2160, channels=4, hasAlpha=true) )
+[2026-12-09T22:49:59+0800] [BEFORE] [#11/45] work/s3_near_raw.png | 用途: Scene 3 製茶工藝 z-near 左側檜木門框 | 狀態: STARTING
+[2026-12-09T22:50:18+0800] [AFTER]  [#10/45] work/s2_near_raw.png | 用途: Scene 2 風土海拔 z-near 青心烏龍嫩芽近景 | 狀態: SUCCESS (Saved generated image -> work/s2_near_raw.png (4419.8 KB, 3840x2160, channels=4, hasAlpha=true) )
+[2026-12-09T22:50:19+0800] [BEFORE] [#12/45] work/w1_column_raw.png | 用途: Transition 1 過場檜木柱 z-wipe | 狀態: STARTING
+[2026-12-09T22:51:05+0800] [AFTER]  [#11/45] work/s3_near_raw.png | 用途: Scene 3 製茶工藝 z-near 左側檜木門框 | 狀態: SUCCESS (Saved generated image -> work/s3_near_raw.png (4149.2 KB, 3840x2160, channels=4, hasAlpha=true) )
+[2026-12-09T22:51:14+0800] [AFTER]  [#12/45] work/w1_column_raw.png | 用途: Transition 1 過場檜木柱 z-wipe | 狀態: SUCCESS (Saved generated image -> work/w1_column_raw.png (6910.0 KB, 3840x2160, channels=4, hasAlpha=true) )
+[2026-12-09T22:52:15+0800] [BEFORE] [#13/45] work/s4_mid_raw.png | 用途: Scene 4 冬茶與冬片 z-mid 左下冬季茶畦石坎 | 狀態: STARTING
+[2026-12-09T22:52:21+0800] [BEFORE] [#14/45] work/w2_ledge_raw.png | 用途: Transition 2 過場檜木橫樑 z-wipe | 狀態: STARTING
+[2026-12-09T22:53:07+0800] [AFTER]  [#13/45] work/s4_mid_raw.png | 用途: Scene 4 冬茶與冬片 z-mid 左下冬季茶畦石坎 | 狀態: SUCCESS (Saved generated image -> work/s4_mid_raw.png (3447.6 KB, 3840x2160, channels=4, hasAlpha=true) )
+[2026-12-09T22:53:08+0800] [BEFORE] [#15/45] work/s4_near_raw.png | 用途: Scene 4 冬茶與冬片 z-near 右側高山松枝 | 狀態: STARTING
+[2026-12-09T22:53:26+0800] [AFTER]  [#14/45] work/w2_ledge_raw.png | 用途: Transition 2 過場檜木橫樑 z-wipe | 狀態: SUCCESS (Saved generated image -> work/w2_ledge_raw.png (6617.0 KB, 3840x2160, channels=4, hasAlpha=true) )
+[2026-12-09T22:53:28+0800] [BEFORE] [#16/45] work/w3_doors_raw.png | 用途: Transition 3 過場對開木格拉門 z-wipe (左右拆門) | 狀態: STARTING
+[2026-12-09T22:54:20+0800] [AFTER]  [#15/45] work/s4_near_raw.png | 用途: Scene 4 冬茶與冬片 z-near 右側高山松枝 | 狀態: SUCCESS (Saved generated image -> work/s4_near_raw.png (4338.8 KB, 3840x2160, channels=4, hasAlpha=true) )
+[2026-12-09T22:54:22+0800] [BEFORE] [#17/45] work/s5_mid_raw.png | 用途: Scene 5 茶室結尾 z-mid 茶席禮盒與陶罐前景 | 狀態: STARTING
+[2026-12-09T22:54:28+0800] [AFTER]  [#16/45] work/w3_doors_raw.png | 用途: Transition 3 過場對開木格拉門 z-wipe (左右拆門) | 狀態: SUCCESS (Saved generated image -> work/w3_doors_raw.png (20530.1 KB, 3840x2160, channels=3, hasAlpha=false) )
+[2026-12-09T22:54:30+0800] [BEFORE] [#18/45] work/w4_pier_raw.png | 用途: Transition 4 過場深色板岩牆柱 z-wipe | 狀態: STARTING
+[2026-12-09T22:55:09+0800] [AFTER]  [#17/45] work/s5_mid_raw.png | 用途: Scene 5 茶室結尾 z-mid 茶席禮盒與陶罐前景 | 狀態: SUCCESS (Saved generated image -> work/s5_mid_raw.png (3402.9 KB, 3840x2160, channels=4, hasAlpha=true) )
+[2026-12-09T22:55:10+0800] [BEFORE] [#19/45] work/s5_near_raw.png | 用途: Scene 5 茶室結尾 z-near 右側檜木格柵邊框 | 狀態: STARTING
+[2026-12-09T22:55:32+0800] [AFTER]  [#18/45] work/w4_pier_raw.png | 用途: Transition 4 過場深色板岩牆柱 z-wipe | 狀態: SUCCESS (Saved generated image -> work/w4_pier_raw.png (5266.1 KB, 3840x2160, channels=4, hasAlpha=true) )
+[2026-12-09T22:56:04+0800] [AFTER]  [#19/45] work/s5_near_raw.png | 用途: Scene 5 茶室結尾 z-near 右側檜木格柵邊框 | 狀態: SUCCESS (Saved generated image -> work/s5_near_raw.png (3901.3 KB, 3840x2160, channels=4, hasAlpha=true) )

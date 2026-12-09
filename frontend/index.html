@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>霧階茶室 Wujie Tea House｜台灣中部山區高山烏龍・焙火烏龍・冬片</title>
+  <meta name="description" content="霧階茶室座落台灣中部山區，專注海拔千公尺高山烏龍、中焙火烏龍與季節冬片，提供預約制山中品茶與小批茶葉禮盒宅配。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#teas">跳至主要內容</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-wordmark" aria-label="霧階茶室首頁">霧階茶室</a>
+      <nav class="site-nav" aria-label="主導覽列">
+        <a href="#teas">茶品選單</a>
+        <a href="#terroir">海拔風土</a>
+        <a href="#craft">製茶工藝</a>
+        <a href="#gifts">網購禮盒</a>
+        <a href="#reservation">品茶預約</a>
+      </nav>
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        aria-label="開啟導覽選單"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="mobile-nav" aria-label="行動版導覽列">
+        <a href="#teas">茶品選單</a>
+        <a href="#terroir">海拔風土</a>
+        <a href="#craft">製茶工藝</a>
+        <a href="#gifts">網購禮盒</a>
+        <a href="#reservation">品茶預約</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. Full-Bleed Atmospheric Hero -->
+    <section class="hero" aria-label="霧階茶室品牌開場">
+      <picture class="hero-media">
+        <img
+          src="assets/hero-mist.jpg"
+          alt="晨霧掠過台灣中部高海拔層疊茶園，茶室木造簷下石桌置有一壺蜜綠高山烏龍茶"
+          width="1920"
+          height="1080"
+          fetchpriority="high"
+        >
+      </picture>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <h1 class="hero-title"><span class="hero-clause">沿霧而上，</span><span class="hero-clause">啜飲千尺山頭茶</span></h1>
+        <p class="hero-subtitle">座落台灣中部山區的小型茶室，專注高山烏龍、焙火烏龍與冬片，提供預約品茶與茶葉禮盒。</p>
+        <div class="hero-action">
+          <a href="#reservation" class="btn-primary">預約山中品茶</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Signature Tea Collection (Interactive Tabbed Editorial Split) -->
+    <section class="section section-mist" id="teas">
+      <div class="container">
+        <div class="section-intro">
+          <h2>三款山中本味，隨海拔與火候分明</h2>
+          <p>
+            1976 年嘉義梅山龍眼林種下首批 7,000 株青心烏龍，開啟台灣高山茶的序幕。霧階茶室依循海拔 1,000 公尺以上的山頭風土，以發酵度與焙火深淺呈現三款常備茶作。
+          </p>
+        </div>
+
+        <div class="segmented-control" role="tablist" aria-label="選擇霧階茶室常備茶品">
+          <button
+            type="button"
+            class="segmented-tab"
+            role="tab"
+            id="tab-high-mountain"
+            aria-selected="true"
+            aria-controls="panel-tea-detail"
+            data-tea="high-mountain"
+          >高山烏龍</button>
+          <button
+            type="button"
+            class="segmented-tab"
+            role="tab"
+            id="tab-roasted"
+            aria-selected="false"
+            aria-controls="panel-tea-detail"
+            data-tea="roasted"
+          >焙火烏龍</button>
+          <button
+            type="button"
+            class="segmented-tab"
+            role="tab"
+            id="tab-dongpian"
+            aria-selected="false"
+            aria-controls="panel-tea-detail"
+            data-tea="dongpian"
+          >冬片</button>
+        </div>
+
+        <div
+          class="tea-showcase"
+          id="panel-tea-detail"
+          role="tabpanel"
+          aria-labelledby="tab-high-mountain"
+        >
+          <figure class="tea-figure">
+            <img
+              id="tea-image"
+              src="assets/tea-high-mountain.jpg"
+              alt="深翠緊結球形高山烏龍茶乾與白瓷杯中蜜綠茶湯"
+              width="960"
+              height="1200"
+            >
+          </figure>
+
+          <div class="tea-ledger">
+            <div class="tea-heading-block">
+              <h3 id="tea-name">清香高山烏龍</h3>
+              <p class="tea-category" id="tea-category">清香型球形烏龍茶・青心烏龍</p>
+            </div>
+
+            <p class="tea-summary" id="tea-summary">
+              嚴選大阿里山與臺中和平梨山系海拔 1,000 公尺以上茶菁，保留原始花香與清鮮山頭氣，茶湯蜜綠透亮、入口甘醇滑軟。
+            </p>
+
+            <dl class="spec-list" id="tea-specs">
+              <div class="spec-row">
+                <dt>產區與海拔</dt>
+                <dd id="spec-origin">大阿里山（平均 1,000 至 1,500 公尺）及臺中和平梨山標章區（1,450 至 2,500 公尺）</dd>
+              </div>
+              <div class="spec-row">
+                <dt>發酵與焙火</dt>
+                <dd id="spec-process">輕度發酵 8% 至 25%，經 60 至 65℃ 熱團揉成球，不焙火或輕焙火定香</dd>
+              </div>
+              <div class="spec-row">
+                <dt>水色與香氣</dt>
+                <dd id="spec-aroma">蜜綠或蜜黃茶湯，散發蘭花、玉蘭花香與蔗糖甜香，尾韻帶淡雅果香</dd>
+              </div>
+              <div class="spec-row">
+                <dt>採收時節</dt>
+                <dd id="spec-season">大阿里山春茶 4 月上中旬至 5 月上旬，冬茶為霜降後至小雪；梨山部分區段一年僅採 2 至 3 次</dd>
+              </div>
+            </dl>
+
+            <div class="tags-sensory" aria-label="臺灣茶 TAGs 五項口感輪廓">
+              <p class="sensory-title">TAGs 五項茶湯口感參考</p>
+              <div class="sensory-grid" id="sensory-grid">
+                <div class="sensory-item">
+                  <span class="sensory-label">餘韻感</span>
+                  <div class="sensory-bar" aria-hidden="true"><span style="width: 84%"></span></div>
+                </div>
+                <div class="sensory-item">
+                  <span class="sensory-label">濃稠度</span>
+                  <div class="sensory-bar" aria-hidden="true"><span style="width: 78%"></span></div>
+                </div>
+                <div class="sensory-item">
+                  <span class="sensory-label">滑順度</span>
+                  <div class="sensory-bar" aria-hidden="true"><span style="width: 90%"></span></div>
+                </div>
+                <div class="sensory-item">
+                  <span class="sensory-label">細緻度</span>
+                  <div class="sensory-bar" aria-hidden="true"><span style="width: 92%"></span></div>
+                </div>
+                <div class="sensory-item">
+                  <span class="sensory-label">純淨度</span>
+                  <div class="sensory-bar" aria-hidden="true"><span style="width: 94%"></span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="section-cta">
+              <a href="#gifts" class="btn-primary" id="tea-gift-link" data-target-gift="wujie-duo">選購此款茶品禮盒</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Deep Forest Ink Band: Elevation Ladder, Phytochemistry & Climate Resilience -->
+    <section class="section section-deep" id="terroir">
+      <div class="container">
+        <div class="section-intro section-intro-wide">
+          <h2>海拔千公尺的雲霧階梯，解開清甜少澀的秘密</h2>
+          <p>
+            農業部與茶改場以海拔 1,000 公尺作為台灣高山茶核心分界。2024 年南投、嘉義與臺中三縣市粗製茶合計產量達 10,776.12 公噸，占全國總產量 79.51%，層層山勢造就截然不同的微氣候與山頭氣。
+          </p>
+        </div>
+
+        <div class="elevation-stage">
+          <div class="elevation-visual" aria-label="台灣中部三大高山茶區海拔階梯示意圖">
+            <svg viewBox="0 0 720 340" class="mountain-svg" role="img" aria-labelledby="mountain-svg-title">
+              <title id="mountain-svg-title">台灣中部高山茶區海拔分層與霧線示意</title>
+              <defs>
+                <linearGradient id="mistFill" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#9AC28B" stop-opacity="0.28" />
+                  <stop offset="100%" stop-color="#14211C" stop-opacity="0.02" />
+                </linearGradient>
+                <linearGradient id="ridgeBack" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#284036" />
+                  <stop offset="100%" stop-color="#14211C" />
+                </linearGradient>
+              </defs>
+
+              <!-- Mountain Ridges -->
+              <path d="M 0 340 L 0 284 C 95 274, 175 232, 265 210 C 345 190, 400 172, 465 148 C 535 122, 600 84, 675 72 L 720 76 L 720 340 Z" fill="url(#ridgeBack)" />
+              <path d="M 0 340 L 0 300 C 115 284, 185 244, 275 220 C 355 198, 415 178, 495 150 C 575 122, 645 96, 720 88 L 720 340 Z" fill="url(#mistFill)" />
+              <path d="M 0 300 C 115 284, 185 244, 275 220 C 355 198, 415 178, 495 150 C 575 122, 645 96, 720 88" fill="none" stroke="#9AC28B" stroke-width="2" stroke-opacity="0.78" />
+
+              <!-- Reference Elevation Gridlines & Labels (drawn on top of mountain fills for zero occlusion) -->
+              <line x1="0" y1="76" x2="720" y2="76" class="grid-line" />
+              <line x1="0" y1="158" x2="720" y2="158" class="grid-line" />
+              <line x1="0" y1="240" x2="720" y2="240" class="grid-line grid-line-threshold" />
+
+              <text x="12" y="68" class="svg-elev-label">2,500 m</text>
+              <text x="12" y="150" class="svg-elev-label">1,500 m</text>
+              <text x="12" y="230" class="svg-elev-label svg-elev-accent">1,000 m 官方高山茶分界</text>
+
+              <!-- Interactive Node Markers -->
+              <g class="terroir-node is-active" data-terroir="alishan" tabindex="0" role="button" aria-label="檢視大阿里山茶區">
+                <circle cx="272" cy="221" r="18" class="node-halo" />
+                <circle cx="272" cy="221" r="6" class="node-core" />
+                <text x="272" y="260" text-anchor="middle" class="svg-node-text">大阿里山</text>
+              </g>
+              <g class="terroir-node" data-terroir="shanlinxi" tabindex="0" role="button" aria-label="檢視杉林溪茶區">
+                <circle cx="445" cy="168" r="18" class="node-halo" />
+                <circle cx="445" cy="168" r="6" class="node-core" />
+                <text x="445" y="206" text-anchor="middle" class="svg-node-text">杉林溪</text>
+              </g>
+              <g class="terroir-node" data-terroir="lishan" tabindex="0" role="button" aria-label="檢視臺中和平梨山茶區">
+                <circle cx="622" cy="108" r="18" class="node-halo" />
+                <circle cx="622" cy="108" r="6" class="node-core" />
+                <text x="622" y="146" text-anchor="middle" class="svg-node-text">臺中和平梨山</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="terroir-detail">
+            <div class="segmented-control segmented-control-dark" role="tablist" aria-label="切換高山茶產區風土">
+              <button type="button" class="segmented-tab" role="tab" aria-selected="true" data-terroir="alishan">大阿里山</button>
+              <button type="button" class="segmented-tab" role="tab" aria-selected="false" data-terroir="shanlinxi">杉林溪</button>
+              <button type="button" class="segmented-tab" role="tab" aria-selected="false" data-terroir="lishan">和平梨山</button>
+            </div>
+
+            <div class="terroir-readout" id="terroir-readout">
+              <h3 id="terroir-title">大阿里山茶區（嘉義梅山、竹崎、番路、阿里山四鄉）</h3>
+              <p id="terroir-desc">
+                茶園分布於台 18 線沿線與鄰近梅山四鄉（阿里山國家風景區保護區內並不產茶），平均海拔 1,000 至 1,500 公尺。坡地壤土排水佳，終年雲霧水氣充足、日夜溫差大，主力栽培青心烏龍與臺茶 12 號（金萱）。
+              </p>
+              <dl class="terroir-facts">
+                <div>
+                  <dt>地質與微氣候</dt>
+                  <dd id="terroir-soil">北回歸線附近壤土坡地，水氣充沛、雲霧聚散分明</dd>
+                </div>
+                <div>
+                  <dt>採收與風味表現</dt>
+                  <dd id="terroir-harvest">春茶 4 月上中旬至 5 月上旬；冬茶主採於霜降後至小雪（10 月 23 日至 11 月 22 日）。青心烏龍具蘭花與蔗糖甜香，回甘醇和</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+
+        <div class="science-grid">
+          <article class="science-column">
+            <h3>為何高海拔茶湯甘鮮而不苦澀</h3>
+            <p>
+              中興大學與茶改場於國際期刊 JFDA 發表之 170 至 1,600 公尺台灣本土實測指出，栽培海拔愈高，茶湯中造成苦澀的總兒茶素與沒食子醯化比例愈低。高冷氣候、雲霧與短日照同時提升茶胺酸與果膠質累積，使青心烏龍展現濃稠滑順與優異耐泡度。
+            </p>
+          </article>
+          <article class="science-column">
+            <h3>面對極端乾旱與晚霜的山林共作</h3>
+            <p>
+              近十年台灣茶區歷經 2021 年百年大旱（受損 1,937 公頃、損失約 1.10 億元，全國單產降至 999 公斤／公頃）、2023 年春旱（2,236 公頃、損失約 1.98 億元）與 2026 年初嘉義四鄉春旱救助。如今茶區導入全臺 23 座微氣象站、防霜風扇（運用 3 至 5°C 上下層溫差吹散霜氣）與 IoT 精準滴灌（省水 13% 至 24%，枯水期增產 2.2 倍並降低苦澀多酚），並尊重大禹嶺等林班地退茶還林的生態復育，珍惜每一季山頭收成。
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Tea-Making Craftsmanship (Subtle Slate-Sage Band) -->
+    <section class="section section-slate" id="craft">
+      <div class="container">
+        <div class="section-intro">
+          <h2>順應午時日光與室溫，完成九道製茶工序</h2>
+          <p>
+            清香型球形高山烏龍須依序歷經採菁、日光萎凋、室內萎凋與浪菁、炒菁、揉捻、初乾、熱團揉、乾燥與精製烘焙，每一度溫濕度皆牽動花香轉化。
+          </p>
+        </div>
+
+        <figure class="craft-banner">
+          <img
+            src="assets/craft-withering.jpg"
+            alt="現代山區製茶坊內，竹篩整齊盛放剛採收的新鮮高山茶菁，進行室內萎凋走水"
+            width="1600"
+            height="900"
+            loading="lazy"
+          >
+        </figure>
+
+        <div class="craft-steps">
+          <article class="craft-step">
+            <h3>採摘午時菜</h3>
+            <p>
+              依茶改場高山茶標準採摘「1 心 2 至 3 葉至對口芽 2 至 3 葉」，避開晨露，於露水散盡後的黃金時段手採。傳統高山手採每公頃需 90 工次，約占栽培管理成本三分之一。
+            </p>
+          </article>
+          <article class="craft-step">
+            <h3>日光與室內浪菁</h3>
+            <p>
+              晴天日射量常逾 800 W/m² 甚至突破 1,300 W/m²，須靈活架設遮蔭網避免曬傷。移入室內後維持 22 至 25℃、相對濕度 70% 至 75%，經 4 至 5 次靜置與浪菁翻動，誘導花香基因 CsNES 表現量提升 4 倍並散去青草味。
+            </p>
+          </article>
+          <article class="craft-step">
+            <h3>殺菁與熱團揉</h3>
+            <p>
+              高溫炒菁迅速終止酵素發酵並穩定香氣；初乾後將茶葉加熱至 60 至 65℃，以布巾束包反覆熱團揉與解塊，雕塑出緊結飽滿的半球形茶乾。
+            </p>
+          </article>
+          <article class="craft-step">
+            <h3>低水率乾燥與焙火</h3>
+            <p>
+              以熱風將茶葉含水率嚴控於 5% 以下，徹底停止殘餘生化反應。高山烏龍維持無焙火或輕焙火呈現山頭花香，焙火烏龍則細火中焙出焦糖果甜與醇厚喉韻。
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Online Gift Boxes (Light Mist Surface + Interactive Order Configurator) -->
+    <section class="section section-mist" id="gifts">
+      <div class="container">
+        <div class="section-intro">
+          <h2>把山間四時風味，裝進日常茶席禮盒</h2>
+          <p>
+            每組禮盒皆採真空小批封存，附產區海拔、採收季節與沖泡水溫建議卡，提供全台宅配寄送。
+          </p>
+        </div>
+
+        <div class="gift-layout">
+          <figure class="gift-figure">
+            <img
+              src="assets/gift-set.jpg"
+              alt="霧階茶室霧灰石紋茶葉禮盒，內置兩罐霧面深松綠金屬茶罐與亞麻封條"
+              width="1200"
+              height="800"
+              loading="lazy"
+            >
+          </figure>
+
+          <form class="gift-configurator" id="gift-form" novalidate>
+            <fieldset class="gift-fieldset">
+              <legend class="fieldset-legend">選擇茶葉禮盒款式</legend>
+
+              <label class="gift-option">
+                <input type="radio" name="gift-sku" value="wujie-duo" data-name="霧階雙韻禮盒" data-price="2280" checked>
+                <span class="gift-option-body">
+                  <span class="gift-option-header">
+                    <span class="gift-option-name">霧階雙韻禮盒</span>
+                    <span class="gift-option-price">NT$ 2,280</span>
+                  </span>
+                  <span class="gift-option-meta">高山烏龍 150g ＋ 焙火烏龍 150g</span>
+                  <span class="gift-option-desc">對照 8% 至 25% 輕發酵山頭花香與 25% 至 30% 中焙火醇厚喉韻，附手工棉紙品飲卡。</span>
+                </span>
+              </label>
+
+              <label class="gift-option">
+                <input type="radio" name="gift-sku" value="lishan-reserve" data-name="雲端單品禮盒" data-price="2860">
+                <span class="gift-option-body">
+                  <span class="gift-option-header">
+                    <span class="gift-option-name">雲端單品禮盒</span>
+                    <span class="gift-option-price">NT$ 2,860</span>
+                  </span>
+                  <span class="gift-option-meta">臺中和平梨山系高山烏龍 150g × 2 罐</span>
+                  <span class="gift-option-desc">取自砂質片狀礫岩高海拔茶區手採午時菜，湯色蜜綠帶黃，展現慢生茶菁的清揚果香與高耐泡度。</span>
+                </span>
+              </label>
+
+              <label class="gift-option">
+                <input type="radio" name="gift-sku" value="winter-sprout" data-name="暖冬限定茶盒" data-price="1680">
+                <span class="gift-option-body">
+                  <span class="gift-option-header">
+                    <span class="gift-option-name">暖冬限定茶盒</span>
+                    <span class="gift-option-price">NT$ 1,680</span>
+                  </span>
+                  <span class="gift-option-meta">冬片 75g ＋ 焙火烏龍 75g</span>
+                  <span class="gift-option-desc">收錄 12 月底至隔年 1 月暖冬萌發之稀少冬片新芽，搭配溫潤中焙烏龍，限量供應。</span>
+                </span>
+              </label>
+            </fieldset>
+
+            <div class="gift-controls-row">
+              <div class="form-field">
+                <label for="gift-qty">訂購盒數</label>
+                <select id="gift-qty" name="quantity">
+                  <option value="1">1 盒</option>
+                  <option value="2">2 盒</option>
+                  <option value="3">3 盒</option>
+                  <option value="5">5 盒（附專屬提袋）</option>
+                  <option value="10">10 盒（企業贈禮）</option>
+                </select>
+              </div>
+              <div class="gift-total-block">
+                <span class="total-label">預估總額（含常溫宅配）</span>
+                <span class="total-amount" id="gift-total">NT$ 2,280</span>
+              </div>
+            </div>
+
+            <div class="gift-recipient-fields">
+              <div class="form-field">
+                <label for="gift-buyer">收件人姓名</label>
+                <input type="text" id="gift-buyer" name="buyer" placeholder="請輸入姓名" autocomplete="name" required>
+              </div>
+              <div class="form-field">
+                <label for="gift-contact">聯絡手機或電子信箱</label>
+                <input type="text" id="gift-contact" name="contact" placeholder="0912-345-678 或 email" required>
+              </div>
+            </div>
+
+            <div class="form-submit-row">
+              <button type="submit" class="btn-primary">送出禮盒訂購單</button>
+              <p class="form-note">本網站為虛構品牌展示，送出後僅於畫面顯示模擬訂購明細，不會實際扣款。</p>
+            </div>
+
+            <div class="form-feedback" id="gift-feedback" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Mountain Tea Room & Tasting Reservation (Slate-Sage Band) -->
+    <section class="section section-slate" id="reservation">
+      <div class="container">
+        <div class="section-intro">
+          <h2>預約中部山區茶席，靜聽一壺水的時間</h2>
+          <p>
+            霧階茶室隱身於台灣中部海拔 1,000 公尺以上山林林道旁，由虛構主理茶師林青禾每日接待三組預約訪客，以山泉與手工瓷壺細品三款當季山頭茶。
+          </p>
+        </div>
+
+        <figure class="room-banner">
+          <img
+            src="assets/tea-room-interior.jpg"
+            alt="霧階茶室室內深色杉木茶桌與大片落地窗，窗外雲霧輕繞台灣中部山嵐與層疊茶園"
+            width="1600"
+            height="900"
+            loading="lazy"
+          >
+        </figure>
+
+        <div class="reservation-layout">
+          <div class="room-info">
+            <h3>茶室資訊與到訪須知</h3>
+            <dl class="spec-list">
+              <div class="spec-row">
+                <dt>茶室位置</dt>
+                <dd>南投縣中部山區霧階林道 18 號（虛構地點，預約確認後提供山路行車指引）</dd>
+              </div>
+              <div class="spec-row">
+                <dt>開放時間</dt>
+                <dd>週三至週日 10:00 至 18:00（週一、二公休，全預約制）</dd>
+              </div>
+              <div class="spec-row">
+                <dt>每日席次</dt>
+                <dd>晨霧席 10:30、午後席 14:00、暮色席 16:30，每時段僅接待一組（1 至 4 位）</dd>
+              </div>
+              <div class="spec-row">
+                <dt>主理茶師</dt>
+                <dd>林青禾（虛構人物），專注高山茶區田間風土與中焙火烏龍工藝</dd>
+              </div>
+            </dl>
+          </div>
+
+          <form class="reservation-form" id="reservation-form" novalidate>
+            <fieldset class="seat-fieldset">
+              <legend class="fieldset-legend">選擇品茶體驗席次</legend>
+              <label class="seat-option">
+                <input type="radio" name="tasting-plan" value="terroir-flight" data-label="山頭對照席（90 分鐘・NT$ 850／位）" checked>
+                <span class="seat-option-body">
+                  <span class="seat-option-title">山頭對照席・90 分鐘・NT$ 850／位</span>
+                  <span class="seat-option-desc">依序品飲高山烏龍、焙火烏龍與季節冬片各一道，對照海拔、發酵與茶湯口感差異。</span>
+                </span>
+              </label>
+              <label class="seat-option">
+                <input type="radio" name="tasting-plan" value="roast-session" data-label="焙火靜心席（120 分鐘・NT$ 1,200／位）">
+                <span class="seat-option-body">
+                  <span class="seat-option-title">焙火靜心席・120 分鐘・NT$ 1,200／位</span>
+                  <span class="seat-option-desc">深度品評輕焙至中焙火烏龍層次，附山間手作茶點二款與茶乾帶回小樣。</span>
+                </span>
+              </label>
+            </fieldset>
+
+            <div class="form-grid-3">
+              <div class="form-field">
+                <label for="res-date">預計日期</label>
+                <input type="date" id="res-date" name="date" required>
+              </div>
+              <div class="form-field">
+                <label for="res-slot">預約時段</label>
+                <select id="res-slot" name="slot">
+                  <option value="10:30 晨霧席">10:30 晨霧席</option>
+                  <option value="14:00 午後席">14:00 午後席</option>
+                  <option value="16:30 暮色席">16:30 暮色席</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="res-guests">預約人數</label>
+                <select id="res-guests" name="guests">
+                  <option value="1 位">1 位</option>
+                  <option value="2 位" selected>2 位</option>
+                  <option value="3 位">3 位</option>
+                  <option value="4 位">4 位</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-field">
+                <label for="res-name">預約人姓名</label>
+                <input type="text" id="res-name" name="name" placeholder="請輸入姓名" autocomplete="name" required>
+              </div>
+              <div class="form-field">
+                <label for="res-phone">聯絡手機</label>
+                <input type="tel" id="res-phone" name="phone" placeholder="0912-345-678" autocomplete="tel" required>
+              </div>
+            </div>
+
+            <div class="form-submit-row">
+              <button type="submit" class="btn-primary">送出預約申請</button>
+              <p class="form-note">預約後茶師將於 24 小時內確認席次（虛構品牌體驗，僅供介面預覽）。</p>
+            </div>
+
+            <div class="form-feedback" id="reservation-feedback" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-wordmark">霧階茶室 Wujie Tea House</p>
+        <p class="footer-meta">南投縣中部山區霧階林道 18 號｜週三至週日 10:00 至 18:00</p>
+      </div>
+      <nav class="footer-nav" aria-label="頁尾導覽">
+        <a href="#teas">茶品選單</a>
+        <a href="#terroir">海拔風土</a>
+        <a href="#craft">製茶工藝</a>
+        <a href="#gifts">網購禮盒</a>
+        <a href="#reservation">品茶預約</a>
+      </nav>
+    </div>
+    <div class="container footer-legal">
+      <p>
+        本網站呈現之「霧階茶室」品牌、茶師人物、地址與價目皆為虛構設定。文案中所載台灣高山茶海拔定義、產區風土、製程參數、季節與氣候數據，皆依據農業部、茶及飲料作物改良場、文化部國家文化記憶庫及公開學術文獻彙整。
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
